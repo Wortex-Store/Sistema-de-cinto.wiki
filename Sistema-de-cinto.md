@@ -1,6 +1,6 @@
 # Sistema de cinto
 
-🔗 **Aqui você irá encontrar todas as exports disponíveis no sistema de logs!**
+🔗 **Aqui você irá encontrar todas as exports disponíveis no sistema de cinto!**
 
 
 ### wortex_cinto
